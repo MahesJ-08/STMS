@@ -1,0 +1,75 @@
+/* Background */
+.auth-bg {
+  height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Card */
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.1);
+  animation: slideUp 0.8s ease;
+}
+
+/* Inputs */
+.custom-input {
+  border-radius: 10px;
+  border: none;
+  padding: 12px;
+  transition: 0.3s;
+}
+
+.custom-input:focus {
+  box-shadow: 0 0 10px #00ffcc;
+  border: none;
+}
+
+/* Button */
+.btn-sport {
+  background: linear-gradient(45deg, #00c853, #64dd17);
+  border: none;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.btn-sport:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #64dd17, #00c853);
+}
+
+/* Switch link */
+.switch-link {
+  color: #00e5ff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.switch-link:hover {
+  text-decoration: underline;
+}
+
+/* Animations */
+@keyframes slideUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

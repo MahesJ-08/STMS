@@ -1,0 +1,91 @@
+.dashboard-container {
+          background: linear-gradient(140deg, #f9f9f9, #e3f2fd);
+          min-height: 100vh;
+          display: flex;
+          justify-content: center;
+          padding: 50px 20px;
+        }
+        .dashboard-card {
+          background: #fff;
+          width: 100%;
+          max-width: 800px;
+          padding: 50px 40px;
+          border-radius: 25px;
+          box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+          border-top: 8px solid #00bfa5;
+        }
+        .dashboard-title {
+          text-align: center;
+          font-size: 2rem;
+          color: #00bfa5;
+          margin-bottom: 30px;
+          font-weight: 800;
+        }
+        .dashboard-alert {
+          background: #b2dfdb;
+          color: #004d40;
+          text-align: center;
+          padding: 12px 15px;
+          border-radius: 15px;
+          margin-bottom: 25px;
+          font-weight: 600;
+        }
+        .dashboard-form {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+        .form-section h3 {
+          font-size: 1.1rem;
+          color: #00796b;
+          margin-bottom: 10px;
+          font-weight: 700;
+        }
+        .form-section select,
+        .form-section input {
+          width: 100%;
+          padding: 12px 15px;
+          border-radius: 15px;
+          border: 1px solid #80cbc4;
+          margin-bottom: 15px;
+          font-size: 1rem;
+          background: #e0f2f1;
+          transition: all 0.3s ease;
+        }
+        .form-section select:focus,
+        .form-section input:focus {
+          outline: none;
+          border-color: #00bfa5;
+          box-shadow: 0 0 10px rgba(0,191,165,0.3);
+        }
+        .team-select {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 15px;
+        }
+        .form-actions {
+          display: flex;
+          justify-content: center;
+        }
+        .form-actions button {
+          background: linear-gradient(135deg, #00bfa5, #1de9b6);
+          color: white;
+          font-weight: 700;
+          border-radius: 25px;
+          padding: 14px 50px;
+          font-size: 1.1rem;
+          border: none;
+          cursor: pointer;
+          box-shadow: 0 7px 20px rgba(0,191,165,0.4);
+          transition: all 0.3s ease;
+        }
+        .form-actions button:hover {
+          background: linear-gradient(135deg, #1de9b6, #00bfa5);
+          transform: translateY(-2px);
+          box-shadow: 0 10px 25px rgba(0,191,165,0.5);
+        }
+        @media(max-width: 600px){
+          .team-select {
+            grid-template-columns: 1fr;
+          }
+        }

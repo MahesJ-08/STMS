@@ -1,0 +1,49 @@
+/* 🌌 Page */
+.players-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 20px;
+  color: #fff;
+}
+
+/* 🎴 Player Card */
+.player-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 15px;
+  transition: 0.3s;
+  height: 100%;
+}
+
+.player-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px #00ffae;
+}
+
+/* 🖼 Player Image */
+.player-img {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #111;
+}
+
+/* 📄 Content */
+.player-content h5 {
+  margin-bottom: 6px;
+}
+
+.player-content p {
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+/* 📱 Mobile */
+@media (max-width: 576px) {
+  .player-img {
+    width: 70px;
+    height: 70px;
+  }
+}

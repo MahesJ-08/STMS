@@ -1,0 +1,96 @@
+.admin-navbar {
+  background: linear-gradient(90deg, #020617, #0f172a);
+  padding: 12px 20px;
+  box-shadow: 0 0 20px rgba(0, 255, 150, 0.2);
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: bold;
+  color: #00ffcc !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-nav .nav-link {
+  color: #cbd5e1 !important;
+  margin: 0 12px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #00ffcc !important;
+  transform: scale(1.05);
+}
+
+/* DROPDOWN */
+.custom-dropdown {
+  background: rgba(15, 23, 42, 0.95) !important;
+  border: none;
+  backdrop-filter: blur(10px) !important;
+  border-radius: 10px;
+  overflow: hidden;
+  z-index: 9999;
+}
+
+.dropdown-item {
+  color: #e2e8f0 !important;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+.dropdown-item:hover {
+  background: #00ffcc !important;
+  color: #000 !important;
+}
+
+/* LOGOUT BUTTON */
+.logout-btn {
+  background: transparent;
+  border: 1px solid #00ffcc;
+  color: #00ffcc;
+  padding: 6px 15px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #00ffcc;
+  color: #000;
+}
+
+/* Enable hover dropdown */
+.nav-item.dropdown {
+  position: relative;
+}
+
+/* Initially hidden */
+.nav-item .dropdown-menu {
+  display: block;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+/* SHOW ON HOVER */
+.nav-item.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Improve toggle look */
+.custom-toggle {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Optional arrow animation */
+.nav-item.dropdown:hover .custom-toggle {
+  color: #00ffcc;
+}

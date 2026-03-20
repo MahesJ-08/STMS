@@ -1,0 +1,85 @@
+/* 🌌 Page */
+.matches-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 20px;
+  color: #fff;
+}
+
+/* 🎴 Match Card */
+.match-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  transition: 0.3s;
+  margin-bottom: 20px;
+}
+
+.match-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px #00ffae;
+}
+
+/* ⚽ Teams Row */
+.match-teams {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 🖼 Logos */
+.team-logo {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  background: #111;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+/* 🧾 Team Name */
+.team-name {
+  margin-top: 5px;
+  font-weight: 600;
+}
+
+/* 🔥 VS */
+.vs-text {
+  font-size: 22px;
+  font-weight: bold;
+  color: #00ffae;
+}
+
+/* 📊 Match Info */
+.match-info {
+  margin-top: 15px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 10px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.label {
+  color: #ccc;
+}
+
+.value {
+  font-weight: 500;
+}
+
+/* 📱 Mobile */
+@media (max-width: 576px) {
+  .match-teams {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .vs-text {
+    margin: 10px 0;
+  }
+}

@@ -1,0 +1,124 @@
+.add-team-wrapper {
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding-bottom: 50px;
+  color: #f1f5f9;
+}
+
+/* Page Title */
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #facc15; /* golden highlight */
+}
+
+/* Card */
+.team-card {
+  background: #0f172a; /* dark card background */
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  max-width: 900px;
+  margin: auto;
+}
+
+.team-card-header {
+  background: linear-gradient(to right, #2563eb, #3b82f6);
+  padding: 15px 20px;
+}
+
+.team-card-header h3 {
+  margin: 0;
+  color: #fef3c7;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Card Body */
+.team-card-body {
+  padding: 20px;
+}
+
+/* Form */
+.team-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #fef3c7;
+}
+
+.form-control {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  font-size: 14px;
+  background: #1e293b;
+  color: #f1f5f9;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #facc15;
+  box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.3);
+}
+
+/* Error Text */
+.error-text {
+  color: #f87171;
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+/* Button */
+.submit-btn {
+  margin-top: 25px;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  background: #facc15;
+  color: #0f172a;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #eab308;
+}
+
+/* Alert */
+.alert {
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.alert-success {
+  background-color: #16a34a;
+  color: white;
+}
+
+.alert-error {
+  background-color: #dc2626;
+  color: white;
+}

@@ -1,0 +1,123 @@
+/* BACKGROUND */
+.modern-bg {
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+/* TITLE */
+.page-title {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* EDIT BAR (TOP STRIP) */
+.edit-bar {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.edit-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.edit-form input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* UPDATE BUTTON */
+.update-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+}
+
+/* TEAM GRID */
+.team-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+/* TEAM CARD */
+.team-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+.team-card-header {
+  background: #1e293b;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+/* BODY */
+.team-body {
+  padding: 15px;
+}
+
+/* TABLE */
+.modern-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.modern-table th {
+  background: #2563eb;
+  color: white;
+  padding: 10px;
+}
+
+.modern-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+/* PLAYER NAME */
+.player-name {
+  font-weight: 500;
+}
+
+/* IMAGE */
+.player-photo {
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+/* ACTION BUTTONS */
+.action-btn {
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  margin-right: 5px;
+}
+
+.action-btn.edit {
+  background: #facc15;
+}
+
+.action-btn.delete {
+  background: #ef4444;
+  color: white;
+}
+
+/* HOVER */
+.team-card-header:hover {
+  background: #0f172a;
+}

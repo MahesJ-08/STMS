@@ -1,0 +1,83 @@
+/* 🌌 Page */
+.tournament-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 20px;
+  color: #fff;
+}
+
+/* 🏆 Titles */
+.section-title {
+  color: #00ffae;
+  margin: 25px 0 15px;
+  font-weight: 700;
+}
+/* 📊 Info alignment */
+.tournament-info {
+  margin-bottom: 10px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+/* 🔤 Left label fixed width */
+.label {
+  width: 90px;
+  font-weight: 600;
+  color: #ccc;
+}
+
+/* 📅 Right value aligned */
+.value {
+  flex: 1;
+  text-align: right;
+  color: #fff;
+}
+/* 🎴 Card */
+.sports-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  transition: 0.3s;
+  cursor: pointer;
+  padding: 15px;
+  height: 100%;
+}
+
+.sports-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px #00ffae;
+}
+
+/* 🖼 Tournament Image */
+.card-img {
+  height: 160px;
+  width: 100%;
+  object-fit: contain;
+  background: #111;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.team-logo {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.player-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* 📱 Mobile */
+@media (max-width: 576px) {
+  .card-img {
+    height: 120px;
+  }
+}

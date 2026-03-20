@@ -1,0 +1,93 @@
+.dashboard-container {
+          background: linear-gradient(140deg, #f9f9f9, #e3f2fd);
+          min-height: 100vh;
+          padding: 50px 20px;
+          display: flex;
+          justify-content: center;
+        }
+        .dashboard-card {
+          width: 100%;
+          max-width: 900px;
+          background: #fff;
+          padding: 40px 30px;
+          border-radius: 25px;
+          box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+          border-top: 8px solid #00bfa5;
+        }
+        .dashboard-title {
+          font-size: 2rem;
+          color: #00bfa5;
+          font-weight: 800;
+          text-align: center;
+          margin-bottom: 25px;
+        }
+        .dashboard-alert {
+          background: #b2dfdb;
+          color: #004d40;
+          text-align: center;
+          padding: 12px 15px;
+          border-radius: 15px;
+          margin-bottom: 20px;
+          font-weight: 600;
+        }
+        .dashboard-table {
+          width: 100%;
+          border-collapse: collapse;
+        }
+        .dashboard-table thead {
+          background: #00bfa5;
+          color: #fff;
+        }
+        .dashboard-table th, .dashboard-table td {
+          padding: 12px 15px;
+          text-align: center;
+          border: 1px solid #e0f2f1;
+        }
+        .dashboard-table tbody tr:nth-child(even) {
+          background: #f1fdfb;
+        }
+        .status-completed {
+          background: #00bfa5;
+          color: #fff;
+          padding: 5px 10px;
+          border-radius: 15px;
+          font-weight: 600;
+        }
+        .status-pending {
+          background: #e0f2f1;
+          color: #004d40;
+          padding: 5px 10px;
+          border-radius: 15px;
+          font-weight: 600;
+        }
+        .winner-name {
+          color: #00796b;
+          font-weight: 700;
+        }
+        .winner-select {
+          padding: 6px 10px;
+          border-radius: 12px;
+          border: 1px solid #80cbc4;
+          background: #e0f2f1;
+        }
+        .btn-delete {
+          padding: 6px 12px;
+          border-radius: 15px;
+          border: none;
+          background: linear-gradient(135deg, #ff5252, #ff1744);
+          color: #fff;
+          font-weight: 600;
+          cursor: pointer;
+          transition: all 0.3s;
+        }
+        .btn-delete:hover {
+          transform: translateY(-2px);
+          box-shadow: 0 5px 15px rgba(255,82,82,0.4);
+        }
+
+        @media(max-width: 768px){
+          .dashboard-table th, .dashboard-table td {
+            padding: 10px;
+            font-size: 0.9rem;
+          }
+        }
